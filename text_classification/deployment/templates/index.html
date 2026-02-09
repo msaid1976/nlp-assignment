@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sentiment Analysis Deployment</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; background: #f6f8fa; color: #111; }
+    .card { max-width: 800px; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    textarea { width: 100%; min-height: 160px; padding: 12px; font-size: 14px; }
+    button { margin-top: 12px; padding: 10px 18px; font-size: 14px; cursor: pointer; }
+    .result { margin-top: 16px; padding: 12px; background: #eaf7ea; border-left: 4px solid #2b8a3e; }
+    .meta { color: #555; font-size: 13px; margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Standalone Sentiment Analysis Demo</h1>
+    <div class="meta">Loaded model: {{ model_name }}</div>
+    <form method="post">
+      <label for="text">Enter review text:</label><br>
+      <textarea id="text" name="text" placeholder="Type text for sentiment prediction...">{{ input_text }}</textarea><br>
+      <button type="submit">Predict Sentiment</button>
+    </form>
+
+    {% if prediction %}
+      <div class="result">
+        <strong>Predicted sentiment:</strong> {{ prediction }}
+      </div>
+    {% endif %}
+  </div>
+</body>
+</html>

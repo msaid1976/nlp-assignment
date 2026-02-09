@@ -1,0 +1,14 @@
+﻿This is a small sample medical corpus for initial testing.
+Replace this file with a real medical science corpus containing at least 100000 words.
+
+The patient was admitted to the emergency department with chest pain and shortness of breath.
+Clinical assessment indicated elevated blood pressure and mild tachycardia.
+The physician ordered a complete blood count and a chest radiograph.
+Laboratory results showed normal hemoglobin but increased inflammatory markers.
+The treatment plan included intravenous fluids and broad-spectrum antibiotics.
+Patients should go to the clinic if symptoms worsen after discharge.
+The patient should return to the clinic for follow-up in two weeks.
+Their medication adherence was reviewed and there were no major adverse effects.
+Too many missed doses may reduce therapeutic effectiveness.
+The nurse documented vital signs and postoperative progress in the medical record.
+The surgical team discussed risk, prognosis, and informed consent before intervention.
